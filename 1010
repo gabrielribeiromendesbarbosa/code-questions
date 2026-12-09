@@ -1,0 +1,17 @@
+
+#include <stdio.h>
+
+int main() {
+    int CODIGO1, NUMERO1;
+    int CODIGO2, NUMERO2;
+    double VALOR1, VALOR2, TOTAL;
+
+    scanf("%d %d %lf", &CODIGO1, &NUMERO1, &VALOR1);
+    scanf("%d %d %lf", &CODIGO2, &NUMERO2, &VALOR2);
+
+    TOTAL = (NUMERO1 * VALOR1) + (NUMERO2 * VALOR2);
+
+    printf("VALOR A PAGAR: R$ %.2lf\n", TOTAL);
+
+    return 0;
+}
